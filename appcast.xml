@@ -3,5 +3,14 @@
   <channel>
     <title>More To Show - Time</title>
     <language>en</language>
+    <item>
+      <title>Version 1.0.2</title>
+      <pubDate>Mon, 21 Dec 2026 11:15:09 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>First version of MTS Time</p>]]></description>
+      <enclosure url="https://github.com/MoreToShow/mts-time-releases/releases/download/v1.0.2/More-To-Show-Time-1.0.2.dmg" type="application/octet-stream" sparkle:edSignature="HS7bjXDzJf1j6vbVcv5SCCm9MWMBSCvuXi8id3epF/iKIuofY1F20QbJ3jcmkAdlxNKdDZXMUXoWvwOqNFPXAA==" length="4030619" />
+    </item>
   </channel>
 </rss>
