@@ -4,6 +4,15 @@
     <title>More To Show - Time</title>
     <language>en</language>
     <item>
+      <title>Version 1.0.8</title>
+      <pubDate>Tue, 22 Dec 2026 13:20:58 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><b>Privacy notice, window titles fixed, past trips</b></p><p>What changed:</p><ul><li>Privacy notice: shown on first launch, nothing recorded before it&#x27;s confirmed, readable in Settings, managers see who confirmed; trips deleted 3 years after the trip</li><li>Travel: show 3 years of trips, time zone only when the clock differs from Brussels, no repeated titles</li><li>Window titles: green tick as soon as it&#x27;s allowed, shows what it reads, fixed signing certificate so the permission survives updates; longer update notes; import of past trips</li></ul>]]></description>
+      <enclosure url="https://github.com/MoreToShow/mts-time-releases/releases/download/v1.0.8/More-To-Show-Time-1.0.8.dmg" type="application/octet-stream" sparkle:edSignature="ygyOXr6b4U5btFi5+jgfiH0TNhEtLtoCfwAzEpHjxfBWOeVGlMcrNk9lH78Y84AIlogYLrJ1vL/3lZdRCKAeAg==" length="4539613" />
+    </item>
+    <item>
       <title>Version 1.0.7</title>
       <pubDate>Tue, 22 Dec 2026 13:05:50 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
