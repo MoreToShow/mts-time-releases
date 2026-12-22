@@ -4,6 +4,15 @@
     <title>More To Show - Time</title>
     <language>en</language>
     <item>
+      <title>Version 1.0.11</title>
+      <pubDate>Tue, 22 Dec 2026 14:06:52 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><b>Learns per person: chats remember their project, recent choices count most</b></p><p>What changed:</p><ul><li>Learn per chat and per person, recent choices weigh most; multi-project people follow the work around the chat; learn as soon as a project is picked</li></ul>]]></description>
+      <enclosure url="https://github.com/MoreToShow/mts-time-releases/releases/download/v1.0.11/More-To-Show-Time-1.0.11.dmg" type="application/octet-stream" sparkle:edSignature="RDmVsAJeoD9ziOdL96OgVoCJWGlQMcNgWWVL1aqqoop51C/konYSUtU+sGXZTgMoonNjemtitSsONPe0bs5/DA==" length="4635132" />
+    </item>
+    <item>
       <title>Version 1.0.10</title>
       <pubDate>Tue, 22 Dec 2026 13:55:39 GMT</pubDate>
       <sparkle:version>10</sparkle:version>
