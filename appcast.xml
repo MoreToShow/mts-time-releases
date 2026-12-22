@@ -4,6 +4,15 @@
     <title>More To Show - Time</title>
     <language>en</language>
     <item>
+      <title>Version 1.0.12</title>
+      <pubDate>Tue, 22 Dec 2026 14:27:44 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><b>Shows the open mail, chat and conversation; choose which apps are recorded</b></p><p>What changed:</p><ul><li>Open mail in Outlook (subject — sender, matched with recent mail from Microsoft 365); selected conversation in Claude/ChatGPT/Notion; web page title; times on unknown lines</li><li>Settings › Apps: exclude apps, or record only chosen apps; &#x27;Don&#x27;t record this app&#x27; under Reading now</li></ul>]]></description>
+      <enclosure url="https://github.com/MoreToShow/mts-time-releases/releases/download/v1.0.12/More-To-Show-Time-1.0.12.dmg" type="application/octet-stream" sparkle:edSignature="YC1TxDcmqbtsoNn0iE5Z9TeHRKGpqvDe0TnoDfITh/M432GeC9Z4UUGm53eKRuVdYwzrmWiXW7sesmU1NeoqDg==" length="4678458" />
+    </item>
+    <item>
       <title>Version 1.0.11</title>
       <pubDate>Tue, 22 Dec 2026 14:06:52 GMT</pubDate>
       <sparkle:version>11</sparkle:version>
