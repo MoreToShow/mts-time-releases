@@ -4,6 +4,15 @@
     <title>More To Show - Time</title>
     <language>en</language>
     <item>
+      <title>Version 1.0.10</title>
+      <pubDate>Tue, 22 Dec 2026 13:55:39 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><b>More detailed tracking: chats, Zoho quotes, project words; draft per project</b></p><p>What changed:</p><ul><li>CI: fix workflow syntax</li><li>Detailed activity: open chat, page heading and project words on screen; draft per project in 30-second slots; remember project per chat/document/page; Mac build in CI</li></ul>]]></description>
+      <enclosure url="https://github.com/MoreToShow/mts-time-releases/releases/download/v1.0.10/More-To-Show-Time-1.0.10.dmg" type="application/octet-stream" sparkle:edSignature="uOf+WX6Z+fX/QsDMnBsbCNDCsjschbsco6t4dM5dKUuUayOq9eIXzV19+FFu5QptPZhuCbgF1uHnjvfsnleiBA==" length="4622746" />
+    </item>
+    <item>
       <title>Version 1.0.9</title>
       <pubDate>Tue, 22 Dec 2026 13:29:03 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
