@@ -4,6 +4,15 @@
     <title>More To Show - Time</title>
     <language>en</language>
     <item>
+      <title>Version 1.0.14</title>
+      <pubDate>Tue, 22 Dec 2026 15:10:11 GMT</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><b>Teams meetings always show; where you worked; note per project</b></p><p>What changed:</p><ul><li>Meetings without a project show as &#x27;Meeting · name&#x27; to place (Teams/Zoom window no longer hides them)</li><li>Where you worked: Mac location every 10 min (named places like Office/Home, else town and country), venue counts for its project, places per project; suggested &#x27;what I did&#x27; note per project, editable</li></ul>]]></description>
+      <enclosure url="https://github.com/MoreToShow/mts-time-releases/releases/download/v1.0.14/More-To-Show-Time-1.0.14.dmg" type="application/octet-stream" sparkle:edSignature="9p760+6JxMethtdgKkrD/8sNJMfmEewwD8cXjhGSfL1yy4Y1iy9EKNHV2yyt7KgSNQgoT8ckinntAtZru/FoBg==" length="4733979" />
+    </item>
+    <item>
       <title>Version 1.0.13</title>
       <pubDate>Tue, 22 Dec 2026 14:35:09 GMT</pubDate>
       <sparkle:version>13</sparkle:version>
