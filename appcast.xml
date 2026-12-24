@@ -4,6 +4,15 @@
     <title>More To Show - Time</title>
     <language>en</language>
     <item>
+      <title>Version 1.0.17</title>
+      <pubDate>Thu, 24 Dec 2026 11:35:18 GMT</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><b>Fix: sidebar clickable again</b></p><p>What changed:</p><ul><li>Fix: sidebar selectable again (tag outside the badge)</li></ul>]]></description>
+      <enclosure url="https://github.com/MoreToShow/mts-time-releases/releases/download/v1.0.17/More-To-Show-Time-1.0.17.dmg" type="application/octet-stream" sparkle:edSignature="yPUC8jIIgYBTEzK5WBoFFJkES5JehJBwozebYGPFlXNt84W2MmpCQKJjnbC9jhpuiVSzHxseyuszSrzDRmm+Bw==" length="4982392" />
+    </item>
+    <item>
       <title>Version 1.0.16</title>
       <pubDate>Thu, 24 Dec 2026 11:29:55 GMT</pubDate>
       <sparkle:version>16</sparkle:version>
