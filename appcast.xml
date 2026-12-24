@@ -4,6 +4,15 @@
     <title>More To Show - Time</title>
     <language>en</language>
     <item>
+      <title>Version 1.0.16</title>
+      <pubDate>Thu, 24 Dec 2026 11:29:55 GMT</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><b>Team calendar: time off, sick leave, telework with approvals</b></p><p>What changed:</p><ul><li>zoho_reauth: confirm with --yes, use --remote</li><li>Script to renew the Zoho token with calendar rights and deploy the sync</li><li>Team calendar: time off, sick leave, telework (fixed day + approvals by management and project management), import from Zoho calendar (TT → Telework)</li><li>Exclude Dropbox, Finder, Music, Podcasts, Spotify, System Settings and TV by default</li><li>Settings › Apps: leave out anything containing chosen words (e.g. netflix in a browser); &#x27;Don&#x27;t record &lt;site&gt;&#x27; under Reading now</li><li>The whole day: first to last moment on the Mac, every used minute in a line, idle time shown as pause</li></ul>]]></description>
+      <enclosure url="https://github.com/MoreToShow/mts-time-releases/releases/download/v1.0.16/More-To-Show-Time-1.0.16.dmg" type="application/octet-stream" sparkle:edSignature="Dn9d+1JfYQknyJwQSA/uVXVWxxD7yNUZrNcOmusLzEe6Vjp7dnjPcnk+Q/a5xGEfQSbpL9aGN8v27/8B4cpPAA==" length="4981604" />
+    </item>
+    <item>
       <title>Version 1.0.15</title>
       <pubDate>Tue, 22 Dec 2026 15:10:42 GMT</pubDate>
       <sparkle:version>15</sparkle:version>
