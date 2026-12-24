@@ -4,6 +4,15 @@
     <title>More To Show - Time</title>
     <language>en</language>
     <item>
+      <title>Version 1.0.21</title>
+      <pubDate>Thu, 24 Dec 2026 13:41:48 GMT</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>1.0.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><b>Working abroad, company info, more detail in the timesheet</b></p><p>What changed:</p><ul><li>No money in the app: days abroad without amounts or rates, no amounts on van reports, no euro amounts in company info, Zoho budget amounts no longer copied (migration 0013)</li><li>Company info page (Mac + iPhone): company numbers, VAT, D-U-N-S, bank, insurance, payroll per company; managers edit</li><li>Fix privacy notice indentation</li><li>Working abroad: days per country (suggested from trips and the Mac&#x27;s location), confirm on Mac and iPhone, managers approve per month with the fee and export for payroll</li><li>iPhone: fix closure</li><li>iPhone app v1: hours (timer, day, week), team calendar (requests, approvals), travel (plan, tickets, contacts), van (status, map, book, trips); shared code with the Mac app; CI builds it</li><li>Mercedes live connection over raw TLS (the runtime&#x27;s WebSocket can&#x27;t send handshake headers); log what it receives</li></ul>]]></description>
+      <enclosure url="https://github.com/MoreToShow/mts-time-releases/releases/download/v1.0.21/More-To-Show-Time-1.0.21.dmg" type="application/octet-stream" sparkle:edSignature="KrpN7HJGg5xCKway37pno1SZZV9qc2LmnBzmr4HNeRqn0abw6IfA4RAyYg2KCNC1/Pj7aodYcw+yUZoTUGTvCA==" length="6789429" />
+    </item>
+    <item>
       <title>Version 1.0.20</title>
       <pubDate>Thu, 24 Dec 2026 13:03:41 GMT</pubDate>
       <sparkle:version>20</sparkle:version>
