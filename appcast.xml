@@ -4,6 +4,15 @@
     <title>More To Show - Time</title>
     <language>en</language>
     <item>
+      <title>Version 1.0.19</title>
+      <pubDate>Thu, 24 Dec 2026 12:44:04 GMT</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.0.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><b>New name More To Show; the van: locator, trips, bookings, km per project</b></p><p>What changed:</p><ul><li>Fix build</li><li>Van: bookings, locator, trips with routes (history log), km per project, reports; High Mobility sync. App renamed More To Show</li><li>Notifications for time off and telework: Mac notifications and mails through Microsoft 365 (leave-mail function + setup script)</li></ul>]]></description>
+      <enclosure url="https://github.com/MoreToShow/mts-time-releases/releases/download/v1.0.19/More-To-Show-Time-1.0.19.dmg" type="application/octet-stream" sparkle:edSignature="Eg4azxM49XyHkhs+BEXaIVsqy/AAY2mkyugOU1BQK72fu4dvrRT9io/iZYG69nanW+FrtVAmFX0EWol0nOz9Aw==" length="5430262" />
+    </item>
+    <item>
       <title>Version 1.0.18</title>
       <pubDate>Thu, 24 Dec 2026 11:44:26 GMT</pubDate>
       <sparkle:version>18</sparkle:version>
